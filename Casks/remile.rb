@@ -1,6 +1,6 @@
 cask "remile" do
   version "0.3.3"
-  sha256 "41234cfe6619df30e86fbc6cea3ca65898bd17ef25a8b4a13f3fe706d42352a2"
+  sha256 "15eef3af426cdc0a4dbeb3967f4dd7eb8a6c1d9d6da1d600270120876ecc951f"
   url "https://github.com/PentagonToy/remile/releases/download/v#{version}/remile-#{version}-arm64.dmg"
   name "remile."
   desc "Local document workspace for reading, writing and library search"
