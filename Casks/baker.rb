@@ -1,6 +1,6 @@
 cask "baker" do
-  version "0.1.6"
-  sha256 "5c39e9f9107e243622682f5cac62095f99a63f4983aa679aea3429e4f2362cb9"
+  version "0.1.7"
+  sha256 "3a1e60bbf9de2f1715d591c7e700d61839b666ba17bcb7d447925244d6a292e3"
 
   url "https://github.com/PentagonToy/Baker/releases/download/v#{version}/Baker-#{version}-arm64.dmg"
   name "Baker"
